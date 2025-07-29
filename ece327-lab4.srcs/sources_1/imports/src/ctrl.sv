@@ -42,7 +42,10 @@ logic accum_last_reg;
 logic ovalid_reg;
 logic busy_reg;
 
+logic [MAT_SIZEW-1:0] finish_cnt;
+
 logic [MAT_SIZEW-1:0] cycle_cnt; // There are NUM ROWS PER OLANE cycles
+logic [MAT_SIZEW-1:0] mod_cnt;
 
 enum {START, READ1, READ2, DOT1, DOT2, DOT3, DOT4, DOT5, ACCUM1, ACCUM2, DONE} per_cycle;
 
@@ -58,44 +61,47 @@ always_ff @(posedge clk) begin
         mat_num_rows_per_olane_reg <= mat_num_rows_per_olane;
         state <= (start) ? COMPUTE : IDLE;
         cycle_cnt <= 0;
+        mod_cnt <= 0;
+        finish_cnt <= vec_num_words * mat_num_rows_per_olane;
         per_cycle <= START;
+        ovalid_reg <= 'd0;
+        accum_first_reg <= 'd0;
+        accum_last_reg <= 'd0;
+        busy_reg <= 'd0;
+        vec_raddr_reg <= 'd0;
+        mat_raddr_reg <= 'd0;
       end
       COMPUTE: begin
+        busy_reg <= 'd1;
+        case (per_cycle)
+          START: begin
+            accum_last_reg <= 'd0;
+            vec_raddr_reg <= vec_start_addr_reg + mod_cnt;
+            mat_raddr_reg <= mat_start_addr_reg + cycle_cnt;
+          end
+          DOT1: ovalid_reg <= 'd1;
+          DOT2: ovalid_reg <= 'd0;
+          ACCUM1: accum_first_reg <= (mod_cnt == 0) ? 'd1 : 'd0;
+          ACCUM2: accum_first_reg <= 'd0;
+          DONE: begin
+            accum_last_reg <= (mod_cnt == vec_num_words_reg - 'd1) ? 'd1 : 'd0;
+            cycle_cnt <= cycle_cnt + 1;
+            if (cycle_cnt == finish_cnt - 'd1) begin
+              state <= IDLE;
+            end
+            
+            if (mod_cnt == vec_num_words_reg - 'd1) begin
+              mod_cnt <= 0;
+            end else begin
+              mod_cnt <= mod_cnt + 1;
+            end
+
+          end
+        endcase
         per_cycle <= per_cycle.next();
       end
-    endcase        
+    endcase
   end
-end
-
-always_comb begin: out_decoder
-  case (state)
-    IDLE: begin
-      ovalid_reg <= 'd0;
-      accum_first_reg <= 'd0;
-      accum_last_reg <= 'd0;
-      busy_reg <= 'd0;
-      vec_raddr_reg <= 'd0;
-      mat_raddr_reg <= 'd0;
-    end
-    COMPUTE: begin
-      busy_reg <= 'd1;
-      case (per_cycle)
-        START: begin
-          accum_last_reg <= 'd0;
-          vec_raddr_reg <= vec_start_addr_reg + (cycle_cnt % vec_num_words_reg);
-          mat_raddr_reg <= mat_start_addr_reg + cycle_cnt;
-        end
-        DOT1: ovalid_reg <= 'd1;
-        DOT2: ovalid_reg <= 'd0;
-        ACCUM1: accum_first_reg <= (cycle_cnt % vec_num_words_reg == 0) ? 'd1 : 'd0;
-        ACCUM2: accum_first_reg <= 'd0;
-        DONE: begin
-          cycle_cnt <= cycle_cnt + 1;
-          accum_last_reg <= (cycle_cnt % vec_num_words_reg == vec_num_words_reg - 'd1) ? 'd1 : 'd0;
-        end
-      endcase
-    end
-  endcase
 end
 
 assign accum_first = accum_first_reg;

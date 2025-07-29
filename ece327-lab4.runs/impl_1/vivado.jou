@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Tue Jul 29 16:10:27 2025
+# Process ID         : 589216
+# Current directory  : /home/leozqi/develop/ece327-lab4/ece327-lab4.runs/impl_1
+# Command line       : vivado -log mvm.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source mvm.tcl -notrace
+# Log file           : /home/leozqi/develop/ece327-lab4/ece327-lab4.runs/impl_1/mvm.vdi
+# Journal file       : /home/leozqi/develop/ece327-lab4/ece327-lab4.runs/impl_1/vivado.jou
+# Running On         : kitsuragi
+# Platform           : Fedora
+# Operating System   : Fedora release 41 (Forty One)
+# Processor Detail   : 11th Gen Intel(R) Core(TM) i5-1140G7 @ 1.10GHz
+# CPU Frequency      : 3500.000 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 16446 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 25036 MB
+# Available Virtual  : 9528 MB
+#-----------------------------------------------------------
+source mvm.tcl -notrace

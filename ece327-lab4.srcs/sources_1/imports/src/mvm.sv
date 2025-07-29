@@ -71,7 +71,7 @@ ctrl #(.VEC_ADDRW(VEC_ADDRW), .MAT_ADDRW(MAT_ADDRW)) ctrl_inst(
 );
 
 logic dot_ovalid [0:NUM_OLANES-1];
-logic signed [OWIDTH-1:0] dot_result [0:NUM_OLANES-1];
+logic signed [IWIDTH*2+3-1:0] dot_result [0:NUM_OLANES-1];
 
 genvar i;
 generate
@@ -86,7 +86,7 @@ mem #(.DATAW(MEM_DATAW), .DEPTH(MAT_MEM_DEPTH)) matrix_mem_inst(
     .rdata(mat_rdata[i])
 );
 
-dot8 #(.IWIDTH(IWIDTH), .OWIDTH(OWIDTH)) dot_inst(
+dot8 #(.IWIDTH(IWIDTH), .OWIDTH(IWIDTH*2+3)) dot_inst(
     .clk(clk),
     .rst(rst),
     .vec0(vec_rdata),
@@ -97,7 +97,7 @@ dot8 #(.IWIDTH(IWIDTH), .OWIDTH(OWIDTH)) dot_inst(
 );
 
 if (i == 0) begin
-    accum #(.DATAW(OWIDTH), .ACCUMW(OWIDTH)) accum_inst(
+    accum #(.DATAW(IWIDTH*2+3), .ACCUMW(OWIDTH)) accum_inst(
         .clk(clk),
         .rst(rst),
         .data(dot_result[i]),
@@ -108,7 +108,7 @@ if (i == 0) begin
         .ovalid(o_valid)
     );
 end else begin
-    accum #(.DATAW(OWIDTH), .ACCUMW(OWIDTH)) accum_inst(
+    accum #(.DATAW(IWIDTH*2+3), .ACCUMW(OWIDTH)) accum_inst(
         .clk(clk),
         .rst(rst),
         .data(dot_result[i]),

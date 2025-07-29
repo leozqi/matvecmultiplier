@@ -3,9 +3,9 @@
 Nov  8 2024
 22:36:55
 /home/leozqi/develop/ece327-lab4/ece327-lab4.sim/sim_1/behav/xsim/glbl.v,1724786425,verilog,,,,glbl,,uvm,,,,,,
-/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sim_1/imports/tb/mvm_tb.sv,1753810702,systemVerilog,,,,mvm_tb,,uvm,,,,,,
+/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sim_1/imports/tb/mvm_tb.sv,1753816441,systemVerilog,,,,mvm_tb,,uvm,,,,,,
 /home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/accum.sv,1753809592,systemVerilog,,/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/ctrl.sv,,accum,,uvm,,,,,,
-/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/ctrl.sv,1753810663,systemVerilog,,/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/dot8.sv,,ctrl,,uvm,,,,,,
-/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/dot8.sv,1753804200,systemVerilog,,/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/mem.sv,,dot8,,uvm,,,,,,
+/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/ctrl.sv,1753816835,systemVerilog,,/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/dot8.sv,,ctrl,,uvm,,,,,,
+/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/dot8.sv,1753815723,systemVerilog,,/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/mem.sv,,dot8,,uvm,,,,,,
 /home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/mem.sv,1751941194,systemVerilog,,/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/mvm.sv,,mem,,uvm,,,,,,
-/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/mvm.sv,1753810064,systemVerilog,,/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sim_1/imports/tb/mvm_tb.sv,,mvm,,uvm,,,,,,
+/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/mvm.sv,1753819672,systemVerilog,,/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sim_1/imports/tb/mvm_tb.sv,,mvm,,uvm,,,,,,

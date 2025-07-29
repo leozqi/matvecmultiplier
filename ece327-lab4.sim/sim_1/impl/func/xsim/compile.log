@@ -1,0 +1,31 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/leozqi/develop/ece327-lab4/ece327-lab4.sim/sim_1/impl/func/xsim/mvm_tb_func_impl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module accum
+INFO: [VRFC 10-311] analyzing module accum_0
+INFO: [VRFC 10-311] analyzing module accum_12
+INFO: [VRFC 10-311] analyzing module accum_15
+INFO: [VRFC 10-311] analyzing module accum_18
+INFO: [VRFC 10-311] analyzing module accum_3
+INFO: [VRFC 10-311] analyzing module accum_6
+INFO: [VRFC 10-311] analyzing module accum_9
+INFO: [VRFC 10-311] analyzing module ctrl
+INFO: [VRFC 10-311] analyzing module dot8
+INFO: [VRFC 10-311] analyzing module dot8_1
+INFO: [VRFC 10-311] analyzing module dot8_10
+INFO: [VRFC 10-311] analyzing module dot8_13
+INFO: [VRFC 10-311] analyzing module dot8_16
+INFO: [VRFC 10-311] analyzing module dot8_19
+INFO: [VRFC 10-311] analyzing module dot8_4
+INFO: [VRFC 10-311] analyzing module dot8_7
+INFO: [VRFC 10-311] analyzing module mem
+INFO: [VRFC 10-311] analyzing module mem_11
+INFO: [VRFC 10-311] analyzing module mem_14
+INFO: [VRFC 10-311] analyzing module mem_17
+INFO: [VRFC 10-311] analyzing module mem_2
+INFO: [VRFC 10-311] analyzing module mem_20
+INFO: [VRFC 10-311] analyzing module mem_5
+INFO: [VRFC 10-311] analyzing module mem_8
+INFO: [VRFC 10-311] analyzing module mem__parameterized0
+INFO: [VRFC 10-311] analyzing module mvm
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sim_1/imports/tb/mvm_tb.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mvm_tb

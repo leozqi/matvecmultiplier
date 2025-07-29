@@ -16,7 +16,7 @@ localparam OWIDTH = 32;
 localparam MEM_DATAW = IWIDTH * 8;
 localparam VEC_DATAW = IWIDTH * 8;
 localparam MAT_DATAW = IWIDTH * 8;
-localparam NUM_OLANES = 8; // NUM_OLANES = 8, M = 128, N = 128
+localparam NUM_OLANES = 32; // NUM_OLANES = 8, M = 128, N = 128
 // Test parameters
 localparam M = 128; // matrix height
 localparam N = 128; // matrix width or vector length
@@ -188,6 +188,7 @@ initial begin
         end
         #(CLK_PERIOD);
     end
+    #(5*CLK_PERIOD);
     if (sim_failed) begin
         $display("TEST FAILED!");
     end else begin

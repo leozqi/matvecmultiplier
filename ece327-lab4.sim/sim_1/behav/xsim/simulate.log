@@ -120,3 +120,13 @@ Time resolution is 1 ps
 [        118] Golden Result =      -81868, DUT Result =      -81868
 [        119] Golden Result =      -79813, DUT Result =      -79813
 [        120] Golden Result =       48734, DUT Result =       48734
+[        121] Golden Result =       46349, DUT Result =       46349
+[        122] Golden Result =      -54306, DUT Result =      -54306
+[        123] Golden Result =      -49873, DUT Result =      -49873
+[        124] Golden Result =       -6581, DUT Result =       -6581
+[        125] Golden Result =        -239, DUT Result =        -239
+[        126] Golden Result =      -84917, DUT Result =      -84917
+[        127] Golden Result =       47848, DUT Result =       47848
+TEST PASSED!
+$stop called at time : 11136 ns : File "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sim_1/imports/tb/mvm_tb.sv" Line 197
+INFO: xsimkernel Simulation Memory Usage: 484488 KB (Peak: 541620 KB), Simulation CPU Usage: 2700 ms

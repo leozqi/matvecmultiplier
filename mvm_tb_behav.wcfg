@@ -11,15 +11,15 @@
       </db_ref>
    </db_ref_list>
    <zoom_setting>
-      <ZoomStartTime time="167.967 ns"></ZoomStartTime>
-      <ZoomEndTime time="438.568 ns"></ZoomEndTime>
-      <Cursor1Time time="246.000 ns"></Cursor1Time>
+      <ZoomStartTime time="10,804.369 ns"></ZoomStartTime>
+      <ZoomEndTime time="11,129.661 ns"></ZoomEndTime>
+      <Cursor1Time time="10,890.398 ns"></Cursor1Time>
    </zoom_setting>
    <column_width_setting>
       <NameColumnWidth column_width="125"></NameColumnWidth>
-      <ValueColumnWidth column_width="183"></ValueColumnWidth>
+      <ValueColumnWidth column_width="171"></ValueColumnWidth>
    </column_width_setting>
-   <WVObjectSize size="32" />
+   <WVObjectSize size="35" />
    <wvobject type="logic" fp_name="/mvm_tb/clk">
       <obj_property name="ElementShortName">clk</obj_property>
       <obj_property name="ObjectShortName">clk</obj_property>
@@ -40,6 +40,14 @@
       <obj_property name="ElementShortName">state</obj_property>
       <obj_property name="ObjectShortName">state</obj_property>
    </wvobject>
+   <wvobject type="array" fp_name="/mvm_tb/dut/ctrl_inst/reset_cnt">
+      <obj_property name="ElementShortName">reset_cnt[9:0]</obj_property>
+      <obj_property name="ObjectShortName">reset_cnt[9:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/mvm_tb/i_vec_start_addr">
+      <obj_property name="ElementShortName">i_vec_start_addr[7:0]</obj_property>
+      <obj_property name="ObjectShortName">i_vec_start_addr[7:0]</obj_property>
+   </wvobject>
    <wvobject type="array" fp_name="/mvm_tb/dut/ctrl_inst/per_cycle">
       <obj_property name="ElementShortName">per_cycle[31:0]</obj_property>
       <obj_property name="ObjectShortName">per_cycle[31:0]</obj_property>
@@ -47,6 +55,12 @@
    <wvobject type="array" fp_name="/mvm_tb/dut/ctrl_inst/cycle_cnt">
       <obj_property name="ElementShortName">cycle_cnt[9:0]</obj_property>
       <obj_property name="ObjectShortName">cycle_cnt[9:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/mvm_tb/dut/ctrl_inst/mod_cnt">
+      <obj_property name="ElementShortName">mod_cnt[9:0]</obj_property>
+      <obj_property name="ObjectShortName">mod_cnt[9:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
    </wvobject>
    <wvobject type="logic" fp_name="/mvm_tb/dut/ctrl_inst/ovalid_reg">
       <obj_property name="ElementShortName">ovalid_reg</obj_property>
@@ -100,54 +114,14 @@
       <obj_property name="ElementShortName">vec0_reg[0:7][7:0]</obj_property>
       <obj_property name="ObjectShortName">vec0_reg[0:7][7:0]</obj_property>
       <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
-      <wvobject type="array" fp_name="/mvm_tb/dut/\gen_matrix_mem[0].dot_inst /vec0_reg[0]">
-         <obj_property name="ElementShortName">[0][7:0]</obj_property>
-         <obj_property name="ObjectShortName">[0][7:0]</obj_property>
-         <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
-      </wvobject>
-      <wvobject type="array" fp_name="/mvm_tb/dut/\gen_matrix_mem[0].dot_inst /vec0_reg[1]">
-         <obj_property name="ElementShortName">[1][7:0]</obj_property>
-         <obj_property name="ObjectShortName">[1][7:0]</obj_property>
-         <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
-      </wvobject>
-      <wvobject type="array" fp_name="/mvm_tb/dut/\gen_matrix_mem[0].dot_inst /vec0_reg[2]">
-         <obj_property name="ElementShortName">[2][7:0]</obj_property>
-         <obj_property name="ObjectShortName">[2][7:0]</obj_property>
-         <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
-      </wvobject>
-      <wvobject type="array" fp_name="/mvm_tb/dut/\gen_matrix_mem[0].dot_inst /vec0_reg[3]">
-         <obj_property name="ElementShortName">[3][7:0]</obj_property>
-         <obj_property name="ObjectShortName">[3][7:0]</obj_property>
-         <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
-      </wvobject>
-      <wvobject type="array" fp_name="/mvm_tb/dut/\gen_matrix_mem[0].dot_inst /vec0_reg[4]">
-         <obj_property name="ElementShortName">[4][7:0]</obj_property>
-         <obj_property name="ObjectShortName">[4][7:0]</obj_property>
-         <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
-      </wvobject>
-      <wvobject type="array" fp_name="/mvm_tb/dut/\gen_matrix_mem[0].dot_inst /vec0_reg[5]">
-         <obj_property name="ElementShortName">[5][7:0]</obj_property>
-         <obj_property name="ObjectShortName">[5][7:0]</obj_property>
-         <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
-      </wvobject>
-      <wvobject type="array" fp_name="/mvm_tb/dut/\gen_matrix_mem[0].dot_inst /vec0_reg[6]">
-         <obj_property name="ElementShortName">[6][7:0]</obj_property>
-         <obj_property name="ObjectShortName">[6][7:0]</obj_property>
-         <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
-      </wvobject>
-      <wvobject type="array" fp_name="/mvm_tb/dut/\gen_matrix_mem[0].dot_inst /vec0_reg[7]">
-         <obj_property name="ElementShortName">[7][7:0]</obj_property>
-         <obj_property name="ObjectShortName">[7][7:0]</obj_property>
-         <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
-      </wvobject>
    </wvobject>
    <wvobject type="array" fp_name="/mvm_tb/dut/\gen_matrix_mem[0].dot_inst /vec0">
       <obj_property name="ElementShortName">vec0[63:0]</obj_property>
       <obj_property name="ObjectShortName">vec0[63:0]</obj_property>
    </wvobject>
    <wvobject type="array" fp_name="/mvm_tb/test_vector">
-      <obj_property name="ElementShortName">test_vector[0:15][7:0]</obj_property>
-      <obj_property name="ObjectShortName">test_vector[0:15][7:0]</obj_property>
+      <obj_property name="ElementShortName">test_vector[0:127][7:0]</obj_property>
+      <obj_property name="ObjectShortName">test_vector[0:127][7:0]</obj_property>
       <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
    </wvobject>
    <wvobject type="array" fp_name="/mvm_tb/dut/\gen_matrix_mem[0].dot_inst /vec1_reg">
@@ -190,8 +164,8 @@
       <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
    </wvobject>
    <wvobject type="array" fp_name="/mvm_tb/o_result">
-      <obj_property name="ElementShortName">o_result[0:3][31:0]</obj_property>
-      <obj_property name="ObjectShortName">o_result[0:3][31:0]</obj_property>
+      <obj_property name="ElementShortName">o_result[0:31][31:0]</obj_property>
+      <obj_property name="ObjectShortName">o_result[0:31][31:0]</obj_property>
       <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
    </wvobject>
    <wvobject type="logic" fp_name="/mvm_tb/o_busy">

@@ -19,6 +19,7 @@ module dot8 # (
 
 /******* Your code starts here *******/
 
+
 logic signed [IWIDTH-1:0] vec0_reg [0:7];
 logic signed [IWIDTH-1:0] vec1_reg [0:7];
 

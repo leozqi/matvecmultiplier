@@ -1,0 +1,6 @@
+0.7
+2020.2
+Nov  8 2024
+22:36:55
+/home/leozqi/develop/ece327-lab4/ece327-lab4.sim/sim_1/impl/timing/xsim/mvm_tb_time_impl.v,1753819275,verilog,,,,accum;accum_0;accum_12;accum_15;accum_18;accum_3;accum_6;accum_9;ctrl;dot8;dot8_1;dot8_10;dot8_13;dot8_16;dot8_19;dot8_4;dot8_7;glbl;mem;mem_11;mem_14;mem_17;mem_2;mem_20;mem_5;mem_8;mem__parameterized0;mvm,,uvm,,,,,,
+/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sim_1/imports/tb/mvm_tb.sv,1753816441,systemVerilog,,,,mvm_tb,,uvm,,,,,,
