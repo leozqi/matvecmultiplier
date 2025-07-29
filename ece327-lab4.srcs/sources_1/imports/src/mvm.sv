@@ -34,10 +34,10 @@ module mvm # (
 
 /******* Your code starts here *******/
 
-logic [1:0] vec_raddr;
-logic [1:0] vec_rdata;
+logic [VEC_ADDRW-1:0] vec_raddr;
+logic [MEM_DATAW-1:0] vec_rdata;
 
-mem #(.DATAW(IWIDTH), .DEPTH(VEC_MEM_DEPTH)) vector_mem(
+mem #(.DATAW(MEM_DATAW), .DEPTH(VEC_MEM_DEPTH)) vector_mem(
     .clk(clk),
     .wdata(i_vec_wdata),
     .waddr(i_vec_waddr),
@@ -51,10 +51,27 @@ logic ctrl_ivalid;
 logic ctrl_first;
 logic ctrl_last;
 
-logic [1:0] mat_raddr;
-logic [1:0] mat_rdata [0:NUM_OLANES-1];
+logic [MAT_ADDRW-1:0] mat_raddr;
+logic [MEM_DATAW-1:0] mat_rdata [0:NUM_OLANES-1];
+
+ctrl #(.VEC_ADDRW(VEC_ADDRW), .MAT_ADDRW(MAT_ADDRW)) ctrl_inst(
+    .clk(clk),
+    .rst(rst),
+    .start(i_start),
+    .vec_start_addr(i_vec_start_addr),
+    .vec_num_words(i_vec_num_words),
+    .mat_start_addr(i_mat_start_addr),
+    .mat_num_rows_per_olane(i_mat_num_rows_per_olane),
+    .vec_raddr(vec_raddr),
+    .mat_raddr(mat_raddr),
+    .accum_first(ctrl_first),
+    .accum_last(ctrl_last),
+    .ovalid(ctrl_ivalid),
+    .busy(o_busy)
+);
+
 logic dot_ovalid [0:NUM_OLANES-1];
-logic signed [1:0] dot_result [0:NUM_OLANES-1];
+logic signed [OWIDTH-1:0] dot_result [0:NUM_OLANES-1];
 
 genvar i;
 generate
@@ -64,17 +81,17 @@ mem #(.DATAW(MEM_DATAW), .DEPTH(MAT_MEM_DEPTH)) matrix_mem_inst(
     .clk(clk),
     .wdata(i_mat_wdata),
     .waddr(i_mat_waddr),
-    .wen(i_mat_wen),
+    .wen(i_mat_wen[i]),
     .raddr(mat_raddr),
     .rdata(mat_rdata[i])
 );
 
-dot8 #(.IWIDTH(MEM_DATAW), .OWIDTH(OWIDTH)) dot_inst(
+dot8 #(.IWIDTH(IWIDTH), .OWIDTH(OWIDTH)) dot_inst(
     .clk(clk),
     .rst(rst),
     .vec0(vec_rdata),
     .vec1(mat_rdata[i]),
-    .ivalid(cntrl_ivalid),
+    .ivalid(ctrl_ivalid),
     .ovalid(dot_ovalid[i]),
     .result(dot_result[i])
 );

@@ -19,17 +19,17 @@ module dot8 # (
 
 /******* Your code starts here *******/
 
-logic [IWIDTH-1:0] vec0_reg [0:7];
-logic [IWIDTH-1:0] vec1_reg [0:7];
+logic signed [IWIDTH-1:0] vec0_reg [0:7];
+logic signed [IWIDTH-1:0] vec1_reg [0:7];
 
-logic [IWIDTH*2-1:0] product_reg [0:7];
-logic [IWIDTH*2:0] sum1_reg [0:3];
-logic [IWIDTH*2+1:0] sum2_reg [0:1];
-logic [OWIDTH-1:0] result_reg;
+logic signed [IWIDTH*2-1:0] product_reg [0:7];
+logic signed [IWIDTH*2:0] sum1_reg [0:3];
+logic signed [IWIDTH*2+1:0] sum2_reg [0:1];
+logic signed [OWIDTH-1:0] result_reg;
 
 logic [4:0] ovalid_reg;
 
-always_ff @(posedge clk or posedge rst) begin
+always_ff @(posedge clk) begin
   if (rst) begin
     vec0_reg <= '{default: '0};
     vec1_reg <= '{default: '0};

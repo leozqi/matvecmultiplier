@@ -20,24 +20,25 @@ module accum # (
 
 /******* Your code starts here *******/
 logic signed [ACCUMW-1:0] accum_reg;
-logic o_valid_reg;
+logic ovalid_reg;
 
-always_ff @(posedge clk or posedge rst) begin
-    if (rst) begin
-        accum_reg <= 'd0;
-        o_valid_reg <= 'd0;
-    end else if (ivalid == 'd1) begin
-        if (first == 'd1) begin
-            accum_reg <= data;
-        end else begin
-            accum_reg <= accum_reg + data;
-        end
+always_ff @(posedge clk) begin
+  if (rst) begin
+      accum_reg <= 'd0;
+      ovalid_reg <= 'd0;
+  end else begin
+    if (ivalid == 'd1) begin
+      if (first == 'd1) begin
+        accum_reg <= data;
+      end else begin
+        accum_reg <= accum_reg + data;
+      end
     end
-    
-    o_valid_reg <= (last) ? 'd1 : 'd0;
+    ovalid_reg <= (last) ? 'd1 : 'd0;
+  end
 end
 
-assign o_valid = o_valid_reg;
+assign ovalid = ovalid_reg;
 assign result = accum_reg;
 
 /******* Your code ends here ********/

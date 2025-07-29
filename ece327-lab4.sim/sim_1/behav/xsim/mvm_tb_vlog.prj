@@ -1,0 +1,14 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  \
+"../../../../ece327-lab4.srcs/sources_1/imports/src/accum.sv" \
+"../../../../ece327-lab4.srcs/sources_1/imports/src/ctrl.sv" \
+"../../../../ece327-lab4.srcs/sources_1/imports/src/dot8.sv" \
+"../../../../ece327-lab4.srcs/sources_1/imports/src/mem.sv" \
+"../../../../ece327-lab4.srcs/sources_1/imports/src/mvm.sv" \
+"../../../../ece327-lab4.srcs/sim_1/imports/tb/mvm_tb.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
