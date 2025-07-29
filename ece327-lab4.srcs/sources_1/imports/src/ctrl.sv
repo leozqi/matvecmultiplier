@@ -85,14 +85,10 @@ always_comb begin: out_decoder
           vec_raddr_reg <= vec_start_addr_reg + (cycle_cnt % vec_num_words_reg);
           mat_raddr_reg <= mat_start_addr_reg + cycle_cnt;
         end
-        DOT1: begin
-          ovalid_reg <= 'd1;
-          accum_first_reg <= (cycle_cnt % vec_num_words_reg == 0) ? 'd1 : 'd0;
-        end
-        DOT2: begin
-          ovalid_reg <= 'd0;
-          accum_first_reg <= 'd0;
-        end
+        DOT1: ovalid_reg <= 'd1;
+        DOT2: ovalid_reg <= 'd0;
+        ACCUM1: accum_first_reg <= (cycle_cnt % vec_num_words_reg == 0) ? 'd1 : 'd0;
+        ACCUM2: accum_first_reg <= 'd0;
         DONE: begin
           cycle_cnt <= cycle_cnt + 1;
           accum_last_reg <= (cycle_cnt % vec_num_words_reg == vec_num_words_reg - 'd1) ? 'd1 : 'd0;

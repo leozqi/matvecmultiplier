@@ -16,10 +16,10 @@ localparam OWIDTH = 32;
 localparam MEM_DATAW = IWIDTH * 8;
 localparam VEC_DATAW = IWIDTH * 8;
 localparam MAT_DATAW = IWIDTH * 8;
-localparam NUM_OLANES = 4; // NUM_OLANES = 8, M = 128, N = 128
+localparam NUM_OLANES = 8; // NUM_OLANES = 8, M = 128, N = 128
 // Test parameters
-localparam M = 16; // matrix height
-localparam N = 16; // matrix width or vector length
+localparam M = 128; // matrix height
+localparam N = 128; // matrix width or vector length
 localparam M_PADDED = $rtoi($ceil(1.0 * M / NUM_OLANES) * NUM_OLANES);
 localparam N_PADDED = $rtoi($ceil(1.0 * N / 8) * 8);
 localparam VEC_MEM_DEPTH = ((N_PADDED / 8) > 256)? N_PADDED / 8 : 256;

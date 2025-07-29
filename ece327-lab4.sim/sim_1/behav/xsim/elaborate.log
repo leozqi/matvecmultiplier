@@ -7,7 +7,7 @@ Starting static elaboration
 Pass Through NonSizing Optimizer
 Completed static elaboration
 Starting simulation data flow analysis
-WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/mvm.sv" Line 7. Module mvm(NUM_OLANES=4) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/mvm.sv" Line 7. Module mvm_default doesn't have a timescale but at least one module in design has a timescale.
 WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/mem.sv" Line 7. Module mem(DATAW=64,DEPTH=256) doesn't have a timescale but at least one module in design has a timescale.
 WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/ctrl.sv" Line 7. Module ctrl_default doesn't have a timescale but at least one module in design has a timescale.
 WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/mem.sv" Line 7. Module mem(DATAW=64) doesn't have a timescale but at least one module in design has a timescale.
@@ -22,9 +22,33 @@ WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sourc
 WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/mem.sv" Line 7. Module mem(DATAW=64) doesn't have a timescale but at least one module in design has a timescale.
 WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/dot8.sv" Line 7. Module dot8 doesn't have a timescale but at least one module in design has a timescale.
 WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/accum.sv" Line 7. Module accum doesn't have a timescale but at least one module in design has a timescale.
-WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/mvm.sv" Line 7. Module mvm(NUM_OLANES=4) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/mem.sv" Line 7. Module mem(DATAW=64) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/dot8.sv" Line 7. Module dot8 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/accum.sv" Line 7. Module accum doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/mem.sv" Line 7. Module mem(DATAW=64) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/dot8.sv" Line 7. Module dot8 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/accum.sv" Line 7. Module accum doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/mem.sv" Line 7. Module mem(DATAW=64) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/dot8.sv" Line 7. Module dot8 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/accum.sv" Line 7. Module accum doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/mem.sv" Line 7. Module mem(DATAW=64) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/dot8.sv" Line 7. Module dot8 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/accum.sv" Line 7. Module accum doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/mvm.sv" Line 7. Module mvm_default doesn't have a timescale but at least one module in design has a timescale.
 WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/mem.sv" Line 7. Module mem(DATAW=64,DEPTH=256) doesn't have a timescale but at least one module in design has a timescale.
 WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/ctrl.sv" Line 7. Module ctrl_default doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/mem.sv" Line 7. Module mem(DATAW=64) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/dot8.sv" Line 7. Module dot8 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/accum.sv" Line 7. Module accum doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/mem.sv" Line 7. Module mem(DATAW=64) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/dot8.sv" Line 7. Module dot8 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/accum.sv" Line 7. Module accum doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/mem.sv" Line 7. Module mem(DATAW=64) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/dot8.sv" Line 7. Module dot8 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/accum.sv" Line 7. Module accum doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/mem.sv" Line 7. Module mem(DATAW=64) doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/dot8.sv" Line 7. Module dot8 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/accum.sv" Line 7. Module accum doesn't have a timescale but at least one module in design has a timescale.
 WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/mem.sv" Line 7. Module mem(DATAW=64) doesn't have a timescale but at least one module in design has a timescale.
 WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/dot8.sv" Line 7. Module dot8 doesn't have a timescale but at least one module in design has a timescale.
 WARNING: [XSIM 43-4099] "/home/leozqi/develop/ece327-lab4/ece327-lab4.srcs/sources_1/imports/src/accum.sv" Line 7. Module accum doesn't have a timescale but at least one module in design has a timescale.
@@ -44,7 +68,7 @@ Compiling module xil_defaultlib.ctrl_default
 Compiling module xil_defaultlib.mem(DATAW=64)
 Compiling module xil_defaultlib.dot8
 Compiling module xil_defaultlib.accum
-Compiling module xil_defaultlib.mvm(NUM_OLANES=4)
+Compiling module xil_defaultlib.mvm_default
 Compiling module xil_defaultlib.mvm_tb
 Compiling module xil_defaultlib.glbl
 Built simulation snapshot mvm_tb_behav
